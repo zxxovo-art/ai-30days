@@ -1,0 +1,5 @@
+name = input("你叫什么： ")
+age = input("你今年几岁： ")
+job = input("你想要找的岗位： ")
+print(f"你好，我是{name},我今年{age}岁，还想找{job}方向的工作")
+print(f"30天计划Day2,今天是第2天，还剩{30-2}天")
